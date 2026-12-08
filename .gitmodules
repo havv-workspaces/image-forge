@@ -1,0 +1,8 @@
+[submodule "rust/apps/image-forge"]
+	path = rust/apps/image-forge
+	url = https://github.com/havv-workspaces/rust-image-forge.git
+	branch = dev
+[submodule "react/apps/image-forge"]
+	path = react/apps/image-forge
+	url = https://github.com/havv-workspaces/react-image-forge.git
+	branch = dev
